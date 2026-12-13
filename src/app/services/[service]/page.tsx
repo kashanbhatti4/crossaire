@@ -15,7 +15,7 @@ export default async function ServicePage({ params }: PageProps) {
     .join(" ");
 
   return (
-    <div className="pt-32 pb-24 px-6 bg-white min-h-screen flex items-center">
+    <div className="pt-14 pb-24 px-6 bg-white min-h-screen flex items-center">
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         {/* Left Column: Service details */}

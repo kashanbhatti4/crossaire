@@ -422,7 +422,7 @@ export default function GalleryClient() {
   return (
     <div className="bg-white min-h-screen">
       {/* 1. HERO & SLIDER SECTION */}
-      <section className="relative text-white pt-32 pb-24 px-6 overflow-hidden bg-[#0C1A2B]">
+      <section className="relative text-white pt-14 pb-20 px-6 overflow-hidden bg-[#0C1A2B]">
         {/* Subtle accent glow in background */}
         <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-accent/10 blur-[120px]"></div>
         <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-accent/5 blur-[120px]"></div>

@@ -98,7 +98,7 @@ export default function AboutPage() {
         }}
       />
       {/* 1. PAGE HEADER (white bg) */}
-      <section className="pt-32 pb-16 px-6 bg-white border-b border-border-stroke/40">
+      <section className="pt-14 pb-16 px-6 bg-white border-b border-border-stroke/40">
         <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
           <span className="subtitle-badge block mb-3">
             (Get to Know Us)

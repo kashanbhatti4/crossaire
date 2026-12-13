@@ -110,7 +110,7 @@ export default async function LocationPage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaJson) }} />
 
       {/* 1. HERO SECTION */}
-      <section className="relative text-white pt-32 pb-24 px-6 overflow-hidden">
+      <section className="relative text-white pt-14 pb-20 px-6 overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('/media/images/why-people-trust.webp')" }} />
         <div className="absolute inset-0 bg-[#0C1A2B]/92" />
         <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">

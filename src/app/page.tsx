@@ -223,37 +223,6 @@ export default function Home() {
         }}
       />
 
-      {/* TOP ACTION BAR: Emergency & Call Us */}
-      <div className="mt-20 bg-[#0B1726] py-3 px-4 sm:px-6 border-b border-white/10">
-        <div className="max-w-2xl lg:max-w-3xl mx-auto grid grid-cols-2 gap-3 sm:gap-4">
-          <a
-            href="/request-a-quote?tab=emergency"
-            className="bg-[#D62828] hover:bg-[#B91C1C] rounded-xl py-2.5 px-3 sm:py-3 sm:px-5 flex flex-col items-center justify-center text-center shadow-sm transition-colors"
-          >
-            <span className="inline-flex items-center gap-1.5 text-white font-bold text-[15px] sm:text-base leading-tight">
-              <span className="w-2 h-2 rounded-full bg-white inline-block shrink-0" aria-hidden="true"></span>
-              <span>Emergency</span>
-            </span>
-            <span className="text-white/90 text-xs sm:text-[13px] font-medium mt-0.5 leading-tight">
-              Available 24/7
-            </span>
-          </a>
-
-          <a
-            href="tel:5717231406"
-            className="bg-white hover:bg-slate-50 rounded-xl py-2.5 px-3 sm:py-3 sm:px-5 flex flex-col items-center justify-center text-center shadow-sm transition-colors"
-          >
-            <span className="inline-flex items-center gap-1.5 text-[#0C1A2B] font-bold text-[15px] sm:text-base leading-tight">
-              <i className="fa-solid fa-phone text-[#1C6CCF] text-xs sm:text-sm"></i>
-              <span>Call Us</span>
-            </span>
-            <span className="text-[#1C6CCF] text-xs sm:text-[13px] font-bold mt-0.5 leading-tight">
-              571-723-1406
-            </span>
-          </a>
-        </div>
-      </div>
-
       {/* SECTION 1: Hero Section with Integrated Our Services Card */}
       <section className="hero-banner relative py-8 sm:py-12 lg:py-16 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">

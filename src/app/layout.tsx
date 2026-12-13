@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
+import EmergencyCallBar from "@/components/EmergencyCallBar";
 import Footer from "@/components/Footer";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -71,6 +72,7 @@ export default function RootLayout({
       </head>
       <body className={`${plusJakartaSans.variable} ${inter.variable} font-sans min-h-screen antialiased text-primary-text bg-main-bg flex flex-col`}>
         <Header />
+        <EmergencyCallBar />
         <main className="flex-grow">{children}</main>
         <Footer />
       </body>

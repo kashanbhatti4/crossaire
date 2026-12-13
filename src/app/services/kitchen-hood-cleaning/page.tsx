@@ -105,7 +105,7 @@ export default function KitchenHoodCleaningPage() {
       />
 
       {/* 1. HERO SECTION */}
-      <section className="relative text-white pt-32 pb-20 px-6 overflow-hidden">
+      <section className="relative text-white pt-14 pb-20 px-6 overflow-hidden">
         {/* Background Image */}
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"

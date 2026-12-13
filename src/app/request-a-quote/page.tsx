@@ -126,7 +126,7 @@ export default async function RequestAQuotePage({ searchParams }: RequestAQuoteP
       />
 
       {/* 1. HERO SECTION (Dark theme) */}
-      <section className="relative text-white pt-32 md:pt-36 pb-16 md:pb-20 px-6 overflow-hidden">
+      <section className="relative text-white pt-14 md:pt-16 pb-16 md:pb-20 px-6 overflow-hidden">
         {/* Accent Glow background blur */}
         <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-accent/20 blur-[120px]"></div>
         <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-accent/5 blur-[120px]"></div>
