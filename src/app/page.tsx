@@ -409,7 +409,7 @@ export default function Home() {
       </section>
 
       {/* SECTION 4: Our Core Services */}
-      <section id="services" className="py-24 px-6 bg-white border-b border-border-stroke">
+      <section id="services" className="scroll-mt-44 py-24 px-6 bg-white border-b border-border-stroke">
         <div className="max-w-7xl mx-auto animate-on-scroll">
           <div className="flex flex-col items-start text-left mb-16">
             <span className="text-sm uppercase tracking-wider font-extrabold text-accent block mb-3">(EXPERT SOLUTIONS)</span>

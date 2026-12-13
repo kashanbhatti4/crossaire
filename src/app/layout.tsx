@@ -73,7 +73,7 @@ export default function RootLayout({
       <body className={`${plusJakartaSans.variable} ${inter.variable} font-sans min-h-screen antialiased text-primary-text bg-main-bg flex flex-col`}>
         <Header />
         <EmergencyCallBar />
-        <main className="flex-grow">{children}</main>
+        <main className="flex-grow pt-[156px] sm:pt-[162px]">{children}</main>
         <Footer />
       </body>
     </html>

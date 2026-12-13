@@ -149,7 +149,7 @@ export default async function RequestAQuotePage({ searchParams }: RequestAQuoteP
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           
           {/* Form Column (First on mobile for fast quote submission, Right on desktop) */}
-          <div id="booking-form-section" className="order-1 lg:order-2 lg:col-span-7 w-full lg:sticky lg:top-24 animate-on-scroll">
+          <div id="booking-form-section" className="order-1 lg:order-2 lg:col-span-7 w-full lg:sticky lg:top-44 animate-on-scroll">
             <div className="mb-6">
               <span className="text-xs uppercase tracking-widest font-extrabold text-accent block mb-2">
                 (Fast Estimate)
