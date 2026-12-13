@@ -4,10 +4,11 @@ import React, { useState, useRef, useEffect } from "react";
 
 interface BookingFormProps {
   initialService?: string;
+  initialTab?: "commercial" | "emergency";
 }
 
-export default function BookingForm({ initialService = "" }: BookingFormProps) {
-  const [tab, setTab] = useState<"commercial" | "emergency">("commercial");
+export default function BookingForm({ initialService = "", initialTab = "commercial" }: BookingFormProps) {
+  const [tab, setTab] = useState<"commercial" | "emergency">(initialTab);
   const [fullname, setFullname] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -203,7 +204,7 @@ export default function BookingForm({ initialService = "" }: BookingFormProps) {
             >
               <span>{serviceType || "Select Service Category"}</span>
               <svg className={`w-3.5 h-3.5 fill-[#0C1A2B] transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""}`} viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clipRule="evenodd" />
               </svg>
             </button>
             

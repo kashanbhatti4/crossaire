@@ -118,15 +118,7 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-white border-b border-border-stroke shadow-[0_4px_20px_rgba(12,26,43,0.01)] transition-all duration-300">
-      {/* Mobile-only always-visible phone banner */}
-      <a
-        href="tel:5717231406"
-        className="md:hidden flex items-center justify-center gap-2 bg-accent text-white text-xs font-semibold py-2.5 px-4"
-      >
-        <i className="fa-solid fa-phone text-[10px]"></i>
-        <span>Call Us — 571-723-1406</span>
-      </a>
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 h-20 flex items-center justify-between">
         {/* Brand Logo */}
         <a href="/" className="flex flex-col items-center group logo-link" onClick={handleMobileLinkClick}>
           <img
@@ -151,7 +143,7 @@ export default function Header() {
           {/* Services Megamenu Dropdown */}
           <div className="relative group py-2">
             <a 
-              href="#services" 
+              href="/#services" 
               className="flex items-center gap-1 transition-colors text-primary-text hover:text-accent"
             >
               <span>Services</span>
@@ -251,7 +243,7 @@ export default function Header() {
             <i className="fa-solid fa-phone text-base"></i>
             <span>571-723-1406</span>
           </a>
-          <a href="/contact" className="btn-primary">Contact Us</a>
+          <a href="/request-a-quote" className="btn-primary">Request a Quote</a>
         </div>
 
         {/* Mobile Menu Trigger */}
@@ -382,7 +374,7 @@ export default function Header() {
             <i className="fa-solid fa-phone text-base text-accent"></i>
             <span>571-723-1406</span>
           </a>
-          <a href="/contact" onClick={handleMobileLinkClick} className="btn-primary w-full py-3 text-center">Contact Us</a>
+          <a href="/request-a-quote" onClick={handleMobileLinkClick} className="btn-primary w-full py-3 text-center">Request a Quote</a>
         </div>
       </div>
     </header>

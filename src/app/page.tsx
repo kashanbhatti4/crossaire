@@ -1,6 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import BookingForm from "@/components/BookingForm";
 import Gallery from "@/components/Gallery";
 // import CoverageMap from "@/components/CoverageMap"; // hidden per request
 // import Testimonials from "@/components/Testimonials"; // hidden per request
@@ -224,50 +223,94 @@ export default function Home() {
         }}
       />
 
-      {/* SECTION 1: Hero Section */}
-      <section className="hero-section relative min-h-screen flex items-center pt-80 pb-8 lg:pt-24 lg:pb-16 px-6">
-        <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-12 lg:items-end items-center">
-          
-          {/* Left Info Block */}
-          <div className="lg:col-span-7 text-white flex flex-col justify-end">
-            <h1 className="display-title text-white mb-1 lg:mb-3 max-w-2xl">
-              Certified Restaurant Hood Cleaning and Repairs
+      {/* TOP ACTION BAR: Emergency & Call Us */}
+      <div className="mt-20 bg-[#0B1726] py-3 px-4 sm:px-6 border-b border-white/10">
+        <div className="max-w-2xl lg:max-w-3xl mx-auto grid grid-cols-2 gap-3 sm:gap-4">
+          <a
+            href="/request-a-quote?tab=emergency"
+            className="bg-[#D62828] hover:bg-[#B91C1C] rounded-xl py-2.5 px-3 sm:py-3 sm:px-5 flex flex-col items-center justify-center text-center shadow-sm transition-colors"
+          >
+            <span className="inline-flex items-center gap-1.5 text-white font-bold text-[15px] sm:text-base leading-tight">
+              <span className="w-2 h-2 rounded-full bg-white inline-block shrink-0" aria-hidden="true"></span>
+              <span>Emergency</span>
+            </span>
+            <span className="text-white/90 text-xs sm:text-[13px] font-medium mt-0.5 leading-tight">
+              Available 24/7
+            </span>
+          </a>
+
+          <a
+            href="tel:5717231406"
+            className="bg-white hover:bg-slate-50 rounded-xl py-2.5 px-3 sm:py-3 sm:px-5 flex flex-col items-center justify-center text-center shadow-sm transition-colors"
+          >
+            <span className="inline-flex items-center gap-1.5 text-[#0C1A2B] font-bold text-[15px] sm:text-base leading-tight">
+              <i className="fa-solid fa-phone text-[#1C6CCF] text-xs sm:text-sm"></i>
+              <span>Call Us</span>
+            </span>
+            <span className="text-[#1C6CCF] text-xs sm:text-[13px] font-bold mt-0.5 leading-tight">
+              571-723-1406
+            </span>
+          </a>
+        </div>
+      </div>
+
+      {/* SECTION 1: Hero Section with Integrated Our Services Card */}
+      <section className="hero-banner relative py-8 sm:py-12 lg:py-16 px-4 sm:px-6">
+        <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
+          {/* Left Column: Hero Headline & Subtext */}
+          <div className="lg:col-span-7 text-left px-1 sm:px-0">
+            <h1 className="text-[28px] sm:text-4xl lg:text-[52px] font-extrabold text-white leading-[1.12] tracking-tight max-w-2xl mb-2.5 sm:mb-4">
+              Certified Restaurant Hood Cleaning &amp; Repairs
             </h1>
-            <p className="text-white/80 text-sm lg:text-lg max-w-xl mb-0 leading-relaxed">
-              Protect your kitchen. Stay NFPA 96 compliant. Certified exhaust cleaning available 24/7 in MD, DC & VA.
+            <p className="text-white/85 text-sm sm:text-base lg:text-lg max-w-xl font-medium leading-relaxed mb-0">
+              NFPA 96 Compliant &middot; 24/7 in MD, DC &amp; VA
             </p>
           </div>
 
-          {/* Right Interactive Form Card Block */}
-          <div id="booking-form-section" className="lg:col-span-5 relative w-full">
-            <BookingForm />
+          {/* Right Column (Desktop) / Below Headline (Mobile): Our Services & Request a Quote Card */}
+          <div className="lg:col-span-5 w-full">
+            <div className="bg-white rounded-2xl p-5 sm:p-7 shadow-2xl border border-white/10">
+              <h2 className="text-[20px] sm:text-2xl font-extrabold text-[#0C1A2B] tracking-tight mb-4">
+                Our Services
+              </h2>
 
-            {/* Hours & Phone Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-              {/* Phone Block */}
-              <div className="flex items-center gap-4 bg-white/5 border border-white/10 rounded-xl p-4 backdrop-blur-sm">
-                <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-accent shrink-0">
-                  <i className="fa-solid fa-phone text-2xl text-accent"></i>
-                </div>
-                <div>
-                  <span className="block text-xs uppercase tracking-wider text-white/50 font-bold">Call Direct</span>
-                  <a href="tel:5717231406" className="text-base font-extrabold text-white hover:text-accent transition-colors">571-723-1406</a>
-                </div>
+              <div className="flex flex-col gap-3">
+                <a
+                  href="/services/kitchen-exhaust-fan-installation"
+                  className="w-full py-3.5 px-5 rounded-xl bg-[#1C6CCF] hover:bg-[#1557A6] text-white font-bold text-base text-center shadow-sm transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  Exhaust Fan Installation
+                </a>
+                <a
+                  href="/services/kitchen-exhaust-fan-repairs"
+                  className="w-full py-3.5 px-5 rounded-xl bg-[#1C6CCF] hover:bg-[#1557A6] text-white font-bold text-base text-center shadow-sm transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  Exhaust Fan Repairs
+                </a>
+                <a
+                  href="/services/kitchen-hood-cleaning"
+                  className="w-full py-3.5 px-5 rounded-xl bg-[#1C6CCF] hover:bg-[#1557A6] text-white font-bold text-base text-center shadow-sm transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  Kitchen Hood Cleaning
+                </a>
+                <a
+                  href="#services"
+                  className="w-full py-3.5 px-5 rounded-xl bg-[#F4F8FD] hover:bg-[#1C6CCF] text-[#1C6CCF] hover:text-white border-2 border-[#1C6CCF] font-bold text-base text-center transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  More Services
+                </a>
               </div>
 
-              {/* Work Hours Block */}
-              <div className="flex items-center gap-4 bg-white/5 border border-white/10 rounded-xl p-4 backdrop-blur-sm">
-                <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-accent shrink-0">
-                  <i className="fa-solid fa-clock text-2xl text-accent"></i>
-                </div>
-                <div>
-                  <span className="block text-xs uppercase tracking-wider text-white/50 font-bold">Operational Hours</span>
-                  <span className="text-base font-extrabold text-white">24/7/365 Service</span>
-                </div>
+              <div className="mt-5">
+                <a
+                  href="/request-a-quote"
+                  className="block w-full py-3.5 px-6 rounded-xl bg-[#0B1726] hover:bg-[#162840] text-white font-bold text-base text-center shadow-md transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  Request a Quote
+                </a>
               </div>
             </div>
           </div>
-          
         </div>
       </section>
 
@@ -550,7 +593,7 @@ export default function Home() {
               <p className="text-body-text text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
                 Don't wait for code infractions or fire marshals. Standardize your kitchen cleaning schedule today.
               </p>
-              <a href="#booking-form-section" className="btn-primary inline-flex">
+              <a href="/request-a-quote" className="btn-primary inline-flex">
                 Get Your Quote
               </a>
             </div>
@@ -681,7 +724,7 @@ export default function Home() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a href="#booking-form-section" className="btn-primary w-full sm:w-auto px-8 py-4 font-bold text-center">
+            <a href="/request-a-quote" className="btn-primary w-full sm:w-auto px-8 py-4 font-bold text-center">
               Request An Inspection
             </a>
             <a href="tel:5717231406" className="w-full sm:w-auto border border-white/20 bg-white/5 hover:bg-white/10 text-white font-bold px-8 py-4 rounded-lg transition-all text-center flex items-center justify-center gap-2">

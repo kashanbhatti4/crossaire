@@ -16,7 +16,7 @@ export default function Faq() {
             Whether you're preparing for an inspection, managing a busy kitchen, or exploring our services, here are the most common answers we provide to restaurant owners, facility managers, and kitchen operators across Virginia, Maryland, and Washington, DC.
           </p>
           <p className="text-sm font-bold text-accent mt-3">
-            Don't see your question? <a href="#booking-form-section" className="underline hover:text-accent-hover transition-colors">Contact us</a> — we're happy to help.
+            Don't see your question? <a href="/request-a-quote" className="underline hover:text-accent-hover transition-colors">Request a quote</a> — we're happy to help.
           </p>
         </div>
 

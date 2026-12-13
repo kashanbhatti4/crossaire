@@ -81,7 +81,7 @@ export default function CoverageMap() {
             </p>
           </div>
           <div className="shrink-0 flex items-center md:justify-end">
-            <a href="#booking-form-section" className="btn-primary transition-transform hover:scale-[1.02] shadow-md">
+            <a href="/request-a-quote" className="btn-primary transition-transform hover:scale-[1.02] shadow-md">
               Get a free quote
             </a>
           </div>
